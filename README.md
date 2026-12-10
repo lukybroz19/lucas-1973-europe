@@ -1,4 +1,4 @@
-# Lucasův test v evropských ekonomikách s vlastní měnou (2000–2019)
+# Replikace Lucasova modelu na evropské ekonomiky s vlastní měnou (2000–2019)
 
 ## Úvod a výzkumná otázka
 
